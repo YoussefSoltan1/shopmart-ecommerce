@@ -30,6 +30,36 @@ A fully functional E-Commerce web application built with Next.js 14 (App Router)
 
 ---
 
+## 📂 Project Structure
+
+app/
+products/
+brands/
+categories/
+cart/
+checkout/
+orders/
+components/
+context/
+services/
+
+---
+
+## 💳 Payment Integration
+
+Stripe Checkout is used for secure payment processing.  
+After successful payment, the user is redirected to the orders page.
+
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YoussefSoltan1/shopmart-ecommerce.git
+cd shopmart-ecommerce
+
 ## 📦 Installation
 
 Clone the repository:
@@ -53,7 +83,32 @@ npm run dev
 
 ---
 
+🎯 Learning Objectives
+
+This project demonstrates:
+
+Working with App Router in Next.js
+
+Handling authentication with JWT
+
+State management using Context API
+
+Consuming external APIs
+
+Payment gateway integration
+
+Building scalable frontend architecture
+
+---
+
 ## 👨‍💻 Author
 
 Youssef Soltan  
 GitHub: https://github.com/YoussefSoltan1
+
+---
+
+📌 Notes
+
+This project was built as part of a Frontend / Full Stack course to demonstrate real-world E-Commerce application development.
+---
