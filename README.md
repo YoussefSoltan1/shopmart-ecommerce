@@ -60,13 +60,6 @@ Clone the repository:
 git clone https://github.com/YoussefSoltan1/shopmart-ecommerce.git
 cd shopmart-ecommerce
 
-## 📦 Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YoussefSoltan1/shopmart-ecommerce.git
-cd shopmart-ecommerce
 ```
 
 Install dependencies:
